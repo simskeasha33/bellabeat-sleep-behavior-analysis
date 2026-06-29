@@ -11,8 +11,8 @@
     •	Sando Mur: Mathematician and Bellabeat’s cofounder; key member of the Bellabeat executive team
     •	Bellabeat marketing analytics team: A team of data analysts responsible for collecting, analyzing, and reporting data that helps guide Bellabeat’s marketing strategy. 
 
-## Objective
-   Identify behavioral patterns associated with healthy and consistent sleep and provide data-driven recommendations to support product and marketing strategies.
+ ## Objective
+    Identify behavioral patterns associated with healthy and consistent sleep and provide data-driven recommendations to support product and marketing strategies.
     
 ## Data Sources
     This project uses the Bellabeat FitBit Fitness Tracker dataset provided through Kaggle and made available as part of the Google Data Analytics Capstone.
@@ -99,12 +99,15 @@
     
 ## Recommendations
     Based on the analysis, three recommendations were developed for Bellabeat.
-Recommendation 1: Deliver Personalized Sleep Guidance
+    Recommendation 1: Deliver Personalized Sleep Guidance
     Provide targeted sleep notifications and wellness recommendations based on users' daily activity patterns to encourage balanced recovery and healthier sleep behaviors.
+    
     Recommendation 2: Promote Consistent Sleep Routines
     Encourage users to maintain regular sleep schedules through bedtime and wind-down reminders, particularly following highly active days.
+    
     Recommendation 3: Encourage Moderate Daily Activity
     Promote moderate activity levels, as moderately active days were associated with the highest sleep efficiency and lowest sleep variability.
+    
     These recommendations can help Bellabeat improve user engagement while supporting healthier and more sustainable sleep behaviors.
     
 ## Dashboard Images
